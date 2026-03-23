@@ -21,7 +21,7 @@ Notebook du défi principal. Implémentez une version complète du protocole BB8
 
 
 ## Exécution sur Google Colab
-- Tutoriel FR  [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/chei2402/algolab-quantique/blob/main/hackathons/Sherhack/2026/side_quests/quantum_crypto_BB84_challenge/tutorials/tutorial.ipynb)
+- Tutoriel FR  [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/IsaVia777/Test/blob/main/side_quests/quantum_crypto_BB84_challenge/tutorials/tutorial.ipynb)
 - Tutoriel EN  [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/chei2402/algolab-quantique/blob/main/hackathons/Sherhack/2026/side_quests/quantum_crypto_BB84_challenge/tutorials/tutorial_EN.ipynb)
 - Challenge FR [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/chei2402/algolab-quantique/blob/main/hackathons/Sherhack/2026/side_quests/quantum_crypto_BB84_challenge/bb84_challenge.ipynb)
 - Challenge EN [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/chei2402/algolab-quantique/blob/main/hackathons/Sherhack/2026/side_quests/quantum_crypto_BB84_challenge/bb84_challenge_EN.ipynb)
@@ -53,10 +53,10 @@ Main challenge notebook. Implement a complete BB84 protocol version using tutori
 
 
 ## Execution on Google Colab
-- Tutorial FR  [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/chei2402/algolab-quantique/blob/main/hackathons/Sherhack/2026/side_quests/quantum_crypto_BB84_challenge/tutorials/tutorial.ipynb)
-- Tutorial EN  [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/chei2402/algolab-quantique/blob/main/hackathons/Sherhack/2026/side_quests/quantum_crypto_BB84_challenge/tutorials/tutorial_EN.ipynb)
-- Challenge FR [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/chei2402/algolab-quantique/blob/main/hackathons/Sherhack/2026/side_quests/quantum_crypto_BB84_challenge/bb84_challenge.ipynb)
-- Challenge EN [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/chei2402/algolab-quantique/blob/main/hackathons/Sherhack/2026/side_quests/quantum_crypto_BB84_challenge/bb84_challenge_EN.ipynb)
+- Tutorial FR  [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/IsaVia777/Test/blob/main/side_quests/quantum_crypto_BB84_challenge/tutorials/tutorial.ipynb)
+- Tutorial EN  [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/IsaVia777/Test/blob/main/side_quests/quantum_crypto_BB84_challenge/tutorials/tutorial_EN.ipynb)
+- Challenge FR [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/IsaVia777/Test/blob/main/side_quests/quantum_crypto_BB84_challenge/bb84_challenge.ipynb)
+- Challenge EN [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/IsaVia777/Test/blob/main/side_quests/quantum_crypto_BB84_challenge/bb84_challenge_EN.ipynb)
 
 
 
